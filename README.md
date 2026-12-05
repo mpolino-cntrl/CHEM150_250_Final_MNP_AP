@@ -6,10 +6,10 @@ Final Project for Computation Chemistry 150_250
 
 ---
 
-###Research Question
+### Research Question
 What happens to electronic-structure approximations when a chemical bond breaks?
 
-###Methods
+### Methods
 We calculated the potential energy curves of H2 using four different computational methods:
 Restricted Hartree-Fock(RHF)
 Unresrtricted Hartree-Fock(UHF)
@@ -17,14 +17,14 @@ Second-order Møller–Plesset perturbation theory(MP2)
 Full Configuration Interaction(FCI)
 Unrestricted Density Functional Theory (DFT)
 
-###Software
+### Software
 Python
 Google Colab
 PySCF
 NumPy
 Matplotlib
 
-###Reproducing the Results
+### Reproducing the Results
 Open the Jupyter notebook CHM150_250Final_MNP_AP.ipynb
 Install PySCF using !pip install pyscf
 Run all code cells in order
